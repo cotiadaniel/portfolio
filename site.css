@@ -157,6 +157,15 @@
 .geo,.plate,.w-b>div{scroll-margin-top:16px}
 @media(max-width:640px){.stack{aspect-ratio:100/152}.site .stack a{left:calc(var(--i)*3%);top:calc(var(--i)*10.66%);width:82%}.site .stack a.on{transform:none}}
 @media(prefers-reduced-motion:reduce){.site .stack a,.stack a::after,.stack span{transition:none}}
+/* News: number, date, title with the text under it, set like the opening paragraph */
+.site #news{color:#000;--ink:#000}
+.site .nw{gap:0;font-size:max(18px,1.55vw);line-height:1;letter-spacing:-.045em;font-weight:400}
+.site .nw>div{display:grid;grid-template-columns:2.6em 7.6em minmax(0,1fr);padding:0 0 1em}
+.site .nw h3{font:inherit;letter-spacing:inherit;margin:0 0 .22em;color:#000}
+.site .nw .tx p{font-weight:300;max-width:none;margin:0;grid-column:auto}
+.site .nw a{color:inherit}
+@media(max-width:640px){.site .nw>div{grid-template-columns:2em minmax(0,1fr)}.site .nw .tx{grid-column:2;margin-top:.12em}}
+.site .nw a{white-space:nowrap}
 /* News: the first five items show; the button shows the rest. */
 .site .nw>div[hidden]{display:none}.site .more{margin-top:12px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 @media(max-width:640px){.site .m-a,.site .m-a nav{column-gap:18px}}
