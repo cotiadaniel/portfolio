@@ -1,0 +1,222 @@
+/* Colour: one blackish blue ink on white. Type: Inter Tight, light. */
+.site{--bg:#fff;--ink:#000;--soft:#6b6b6b;--link:#0c1f3f;--slab:#0c1f3f;--gap:20px;--side:clamp(16px,2.6vw,34px);
+ --font:"Instrument Sans","Helvetica Neue",Arial,sans-serif;--fs:16px;--big:clamp(28px,4.1vw,50px);--mid:24px;--ls:0;--lh:1.35;
+ background:var(--bg);color:var(--ink);font:400 var(--fs)/var(--lh) var(--font);letter-spacing:var(--ls)}
+.site[data-colour=d]{--ink:#0c1f3f;--soft:#0c1f3f}
+.site[data-type=e]{--font:"Inter Tight","IBM Plex Sans JP",sans-serif;--fs:16px;--big:clamp(26px,3.2vw,38px);--mid:26px;--ls:.008em;--lh:1.4;font-weight:300}
+.site *{box-sizing:border-box;min-width:0}
+.site section{padding:14px var(--side) 34px}
+.site section[data-part=menu]{padding-bottom:10px}
+.site :is(h1,h2,h3,b){font-weight:inherit;font-size:inherit;margin:0;line-height:inherit;letter-spacing:inherit}
+.site :is(p,dl,dd,ol){margin:0}
+.site img{display:block;width:100%;height:auto;background:#ddd}
+.site a{color:var(--link);text-underline-offset:.16em;text-decoration-thickness:1px}
+.site section button{font:inherit;letter-spacing:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer;display:block;width:100%}
+.site :is(a,button,summary):focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.site small{font-size:13px}
+.site .s,.site small,.site dt{color:var(--soft)}
+.site :is(.t,.s,.tx,.pic){display:block}
+.site .hd{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin-bottom:16px;align-items:baseline}
+.site .hd h2{font-size:var(--mid);line-height:1.15}
+.site .hd p{grid-column:1/-1;max-width:68ch}
+.m-a{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 26px}
+.m-a nav{display:flex;flex-wrap:wrap;gap:4px 24px}
+.site .m-a a{color:var(--ink);text-decoration:none}
+.site .m-a nav a:hover{text-decoration:underline}
+.o-a h1{font-size:var(--big);line-height:1.1;max-width:22em;letter-spacing:-.01em;margin-bottom:14px;text-wrap:pretty}
+.site .o-a p{font-weight:300;max-width:78ch;margin-bottom:22px}
+.site .o-a h1 a{color:inherit}
+.o-a img,.g-a img{aspect-ratio:3/2;object-fit:cover;object-position:top}
+.b-c dl{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid;margin-bottom:14px}
+.b-c dl div{position:relative;padding:0 8px 7px 14px}
+.b-c dl div::before{content:"";position:absolute;left:0;bottom:0;height:10px;border-left:1px solid}
+.b-c p{max-width:78ch;padding-left:14px}
+.tools{display:flex;justify-content:space-between;align-items:flex-start;gap:4px 30px;margin-bottom:10px}
+.view{display:flex;flex-wrap:wrap;gap:0 18px}
+.view{flex:none}
+.site section .view button{width:auto;min-height:32px}
+.view [aria-pressed=true]{text-decoration:underline;text-underline-offset:.2em}
+.views[data-view=list]>:is(.v-gallery,.v-loose),.views[data-view=gallery]>:is(.v-list,.v-loose),.views[data-view=loose]>:is(.v-list,.v-gallery),.site [hidden]{display:none!important}
+.site section .ls .row{display:grid;grid-template-columns:2.4em 1fr;padding:3px 0}
+.site section .ls .row{grid-template-columns:2.4em 1.4fr 1fr;column-gap:12px}
+.v-loose p{display:flex;justify-content:flex-end;margin-bottom:6px}
+.site section .again{width:auto;min-height:32px;text-decoration:underline;text-underline-offset:.2em}
+.table{position:relative}
+.table>div{position:absolute;display:flex}
+.table .cell{flex:1}
+.table img{transition:box-shadow .15s}
+.sheet:has(.cell:focus-visible) img{box-shadow:0 10px 28px #0c1f3f66}
+.table>div:is(:hover,:focus-within){z-index:999!important}
+.table .cap{display:block;font-size:13px;line-height:1.3;padding-top:3px;user-select:none}
+@media(hover:hover){
+.table .cell{cursor:grab}
+.sheet:not(:has(.cell+.cell)):hover img{box-shadow:0 10px 28px #0c1f3f66}
+.sheet:has(.cell+.cell):hover{filter:drop-shadow(0 10px 14px #0c1f3f66)}
+.table .cap span{visibility:hidden}
+.table .cell:is(:hover,:focus-visible) .cap span{visibility:visible}
+.table .cap{position:relative}
+.table .cap span{position:absolute;left:0;right:0;top:0;padding:3px 0 0 1.9em;background:linear-gradient(90deg,transparent 1.7em,var(--bg) 0)}
+}
+.g-a{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px var(--gap);align-items:start}
+.g-a .tx{margin-top:9px;line-height:1.3}
+.t-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:12px}
+.site .cover{display:flex;flex-direction:column;justify-content:space-between;gap:20px;aspect-ratio:4/5;padding:12px;background:color-mix(in srgb,var(--slab) 10%,var(--bg));color:var(--ink);text-decoration:none}
+.cover span:first-child{font-size:clamp(var(--fs),1.5vw,20px);line-height:1.2;overflow-wrap:anywhere}
+.site a.cover:hover{background:var(--slab);color:var(--bg)}
+.site .plate:hover .t{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+.g-b{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:26px 24px;align-items:start}
+.g-b .tx{margin-top:8px}
+.w-b{display:grid;gap:22px}
+.w-b>div{display:grid;grid-template-columns:150px 1fr;column-gap:20px;grid-template-rows:auto 1fr;max-width:76ch}
+.w-b img{grid-row:1/3}
+.nw{display:grid;gap:12px}
+.nw>div{display:grid;grid-template-columns:2.2em 9.5em minmax(0,66ch)}
+.t-d{columns:2 340px;column-gap:28px}
+.t-d>div{display:grid;grid-template-columns:2.2em 1fr;break-inside:avoid;padding-bottom:12px}
+.c-a{display:flex;flex-wrap:wrap;gap:6px 34px;justify-content:space-between}
+.c-a p:last-child{display:flex;gap:18px}
+.site .c-a a{color:var(--ink)}
+@media(min-width:900px){
+.g-a{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:640px){
+.nw>div{grid-template-columns:2.2em 1fr}
+.nw p{grid-column:2}
+.site{--gap:10px}
+.b-c dl{grid-template-columns:1fr 1fr}
+.b-c dl div{padding-top:8px}
+.g-b{grid-template-columns:1fr 1fr;gap:18px 12px}
+.w-b>div{grid-template-columns:120px 1fr}
+.site section .ls .row{grid-template-columns:2.4em 1fr}
+.ls .s{grid-column:2}
+.tools{flex-direction:column-reverse}
+.t-g{grid-template-columns:1fr 1fr}
+}
+#viewer{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#fff;color:#000;font:400 14px/1.35 "Instrument Sans",Arial,sans-serif}
+#viewer[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
+#viewer::backdrop{background:#fff}
+#viewer img{width:100%;height:100%;object-fit:contain;padding:12px;box-sizing:border-box}
+#viewer div{display:flex;flex-wrap:wrap;align-items:center;gap:0 20px;padding:0 16px 8px}
+#viewer p{margin:0;flex:1 1 240px}
+#viewer button{font:inherit;background:none;border:0;color:inherit;min-height:44px;min-width:44px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+/* Study gallery: maps packed close together. The title sits on a white film that shows on hover or keyboard focus. */
+.site [data-part=study] .g-a{grid-template-columns:repeat(5,minmax(0,1fr));gap:2px}
+[data-part=study] .plate{position:relative}
+.site [data-part=study] .g-a .tx{position:absolute;inset:0;margin:0;padding:8px 10px;overflow:hidden;font-size:15px;line-height:1.25;background:#ffffffe0;opacity:0;transition:opacity .15s}
+[data-part=study] .plate:is(:hover,:focus-visible) .tx{opacity:1}
+.site [data-part=study] .plate:hover .t{text-decoration:none}
+@media(max-width:1100px){.site [data-part=study] .g-a{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:900px){.site [data-part=study] .g-a{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.site [data-part=study] .g-a{grid-template-columns:repeat(2,minmax(0,1fr))}.site [data-part=study] .g-a .tx{font-size:13px;padding:6px 8px;letter-spacing:0}}
+/* A pressed Study map floats over the page. */
+#viewer.float{inset:0;margin:auto;width:fit-content;height:fit-content;overflow:hidden;color:#0c1f3f;font-family:"Inter Tight","IBM Plex Sans JP",Arial,sans-serif;font-weight:300;box-shadow:0 18px 60px #0c1f3f59}
+#viewer.float::backdrop{background:#ffffffb8}
+#viewer.float img{width:min(92vw,1100px,calc((92dvh - 100px)*var(--r)));height:auto;aspect-ratio:var(--r);padding:0}
+#viewer.float div{width:0;min-width:100%;box-sizing:border-box;padding:0 12px}
+@media(prefers-reduced-motion:no-preference){#viewer.float[open]{animation:float .2s ease-out}@keyframes float{from{opacity:0;transform:translateY(14px) scale(.97)}}}
+@media(max-width:640px){#viewer.float p{flex-basis:100%;padding-top:8px}}
+/* Maps gallery: every picture whole, at its own proportions, each one starting right beside the one before it.
+   --col is the widest a picture gets (the double train sheet is wider); none is taller than that. Three fit in a row, two on small screens.
+   A row lines up by the tops of its pictures, or by their feet (.foot, set in site.js): the empty text line at the end of .pic is the row's baseline. */
+.site [data-part=maps] .g-a{--n:2;--col:calc((100cqw - (var(--n) - 1)*var(--gap))/var(--n) - .1px);display:flex;flex-wrap:wrap;align-items:flex-start;gap:26px var(--gap)}
+[data-part=maps] .v-gallery{container-type:inline-size}
+@media(min-width:900px){.site [data-part=maps] .g-a{--n:3}}
+.site [data-part=maps] .g-a .plate{flex:none;width:calc(var(--col)*min(1,var(--r))*var(--s,1))}
+.site [data-part=maps] .g-a .wide{width:calc(var(--col)*1.7762)}
+.site [data-part=maps] .g-a .foot{align-self:baseline}
+[data-part=maps] .g-a .pic{position:relative;line-height:0;padding-top:calc(100%/var(--r))}
+[data-part=maps] .g-a .pic::before{content:"\200b"}
+.site [data-part=maps] .g-a img{position:absolute;top:0;left:0;width:100%;height:auto;aspect-ratio:var(--r);object-fit:contain;background:none}
+.site [data-part=maps] .g-a .tx{margin:9px 0 0}
+/* GeoCite web maps: two columns of pictures, then one with the title and text. */
+.geo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px var(--gap);margin-bottom:26px;align-items:start}
+.site .geo h3{margin:-.12em 0 0;font-size:clamp(19px,1.5vw,24px);line-height:1.1;letter-spacing:-.03em;text-wrap:pretty}
+.geo-pics{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
+.geo-tx{display:grid;gap:10px}
+@media(max-width:640px){.geo-tx{grid-column:1/-1}.geo-pics{grid-column:1/-1}}
+/* Related works: covers in two columns, then one row of published maps. */
+.w-h{margin:22px 0 8px!important;font-size:20px!important}.hd+.w-h{margin-top:0!important}
+.site .w-b{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px}.site .w-b>div{max-width:none;align-items:start}.site .w-b a:has(img){grid-row:1/3}
+.w-l{max-width:68ch;margin-bottom:10px!important}
+.w-m{display:grid;grid-template-columns:repeat(4,2fr) 3fr;gap:4px}.w-m img{aspect-ratio:2/3;object-fit:cover}.w-m a:nth-child(-n+4){grid-row:1/3}.site .w-m a:nth-child(n+5) img{aspect-ratio:2/1}.w-m a:nth-child(n+5){grid-column:5}.w-m a:last-child{align-self:end}
+@media(max-width:900px){.site .w-b{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.w-m{grid-template-columns:1fr 1fr}.w-m a:nth-child(-n+4){grid-row:auto}.w-m a:nth-child(n+5){grid-column:1/-1}}
+.w-n{margin-top:16px!important}.w-p{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+@media(max-width:640px){.w-p{grid-template-columns:1fr 1fr}}
+/* In two columns the first map takes the whole row, so the two train maps (16 and 17) stay side by side. */
+@media(max-width:899px){.site [data-part=maps] .g-a>.plate:first-child{width:calc(100cqw*min(1,var(--r)));margin-right:calc(100cqw - 100cqw*min(1,var(--r)))}}
+
+/* Opening: maps stacked like cards, the first in front. The one pointed at rises and the rest fade back. */
+.stack{position:relative;aspect-ratio:100/40.5;isolation:isolate}
+.site .stack a{position:absolute;left:calc(var(--i)*9%);top:calc(var(--i)*3.83%);width:46%;z-index:calc(9 - var(--i));display:block;color:inherit;text-decoration:none;background:#fff;box-shadow:0 1px 10px #0c1f3f33;transition:transform .2s ease-out,box-shadow .2s}
+.stack img{display:block;width:100%}
+.stack a::after{content:"";position:absolute;inset:0;background:#fff;opacity:0;transition:opacity .2s}
+.stack span{position:absolute;inset:auto 0 0;padding:7px 10px;background:#fffffff0;line-height:1.3;opacity:0;transition:opacity .2s}
+.site .stack a.on{z-index:20;transform:scale(1.05);box-shadow:0 18px 50px #0c1f3f66}
+.stack a.on span{opacity:1}.stack.up a:not(.on)::after{opacity:.6}
+.geo,.plate,.w-b>div{scroll-margin-top:16px}
+@media(max-width:640px){.stack{aspect-ratio:100/152}.site .stack a{left:calc(var(--i)*3%);top:calc(var(--i)*10.66%);width:82%}.site .stack a.on{transform:none}}
+@media(prefers-reduced-motion:reduce){.site .stack a,.stack a::after,.stack span{transition:none}}
+/* News: the first five items show; the button shows the rest. */
+.site .nw>div[hidden]{display:none}.site .more{margin-top:12px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+@media(max-width:640px){.site .m-a,.site .m-a nav{column-gap:18px}}
+/* Essays: the line with role, publisher and date is very thin. */
+.cover>span:last-child,.t-d .by{font-weight:200}
+/* Subtitles: the text's own one, or an English one for Tagalog texts. */
+.site .cover .st{display:block;margin-top:6px;font-size:14px;line-height:1.3;font-weight:300}
+/* Opening: name and roles on the first line, then the paragraph, as one large text across the page. It grows with the window. The roles are animated in site.js. */
+.site .say{font-size:max(19px,2.4vw);line-height:1;letter-spacing:-.045em;font-weight:300;--ink:#000;color:#000;margin-bottom:26px}
+.site .say :is(h1,p){display:inline;font:inherit;letter-spacing:inherit;margin:0;max-width:none}.site .say p{display:block}.site .say a{color:inherit}
+.site .say h1{font-weight:700;word-spacing:.05em;color:var(--ink);text-transform:uppercase}
+.roles{font-kerning:none}.roles span{display:inline-block;position:relative;text-align:center}.roles .caret{box-shadow:.08em 0 0 var(--ink)}
+.roles i{position:absolute;inset:0;background:var(--ink);transform-origin:left}
+.roles .glitch{animation:gl-in .12s steps(2) both}
+.roles .glitch::before,.roles .glitch::after{content:attr(data-text)/"";position:absolute;left:0;top:0;background:var(--bg)}
+.roles .glitch::before{animation:gl-a 1.1s steps(1) both}.roles .glitch::after{color:#8a8a8a;animation:gl-b 1.1s steps(1) both}
+@keyframes gl-in{from{opacity:0}}
+@keyframes gl-a{0%{clip-path:inset(0 0 55% 0);transform:translateX(-.5em)}22%{clip-path:inset(35% 0 30% 0);transform:translateX(.35em)}45%{clip-path:inset(60% 0 0 0);transform:translateX(-.25em)}70%{clip-path:inset(15% 0 60% 0);transform:translateX(.15em)}88%,to{clip-path:inset(100% 0 0 0);transform:none}}
+@keyframes gl-b{0%{clip-path:inset(60% 0 8% 0);transform:translateX(.6em)}22%{clip-path:inset(5% 0 75% 0);transform:translateX(-.4em)}45%{clip-path:inset(30% 0 50% 0);transform:translateX(.3em)}70%{clip-path:inset(72% 0 5% 0);transform:translateX(-.15em)}88%,to{clip-path:inset(100% 0 0 0);transform:none}}
+.keep{white-space:nowrap}
+/* Landscape screens: 15% of the width stays empty on the left and on the right. */
+@media(orientation:landscape){.site{--side:15vw}.site .say{font-size:max(17px,2.2vw)}}
+
+/* Calling card button in the menu. Pointing at it fills the front card and pulls the back one out. */
+.site .m-a a{color:#000}.site .m-a .card{display:block;margin:-12px -6px -10px -4px;padding:11px 6px}
+.card svg{display:block;overflow:visible;fill:#fff;stroke:currentColor;stroke-width:1}
+.card .qr{fill:currentColor;stroke:none}.card :is(rect,path){transition:fill .18s,stroke .18s,transform .18s}
+.card:is(:hover,:focus-visible) .fr rect{fill:currentColor}.card:is(:hover,:focus-visible) .fr path{stroke:#fff}.card:is(:hover,:focus-visible) .qr{fill:#fff;stroke:none}
+.card:is(:hover,:focus-visible) .bk{transform:translate(3px,-3px)}
+@media(prefers-reduced-motion:reduce){.card :is(rect,path){transition:none}}
+
+/* Calling card window */
+#card{position:fixed;inset:0;margin:auto;z-index:1000;width:min(560px,calc(100vw - 24px),calc((100dvh - 172px)*1.42 + 32px));height:fit-content;box-sizing:border-box;border:0;padding:0 16px 8px;overflow:hidden;background:#fff;color:#0c1f3f;font:300 16px/1.4 "Inter Tight","IBM Plex Sans JP",sans-serif;box-shadow:0 18px 60px #0c1f3f59,0 0 0 1px #0c1f3f}
+#card .bar{display:flex;justify-content:space-between;align-items:center;margin:0 -16px 14px;padding:0 16px;border-bottom:1px solid;cursor:move;touch-action:none;user-select:none;-webkit-user-select:none}
+#card button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}#card .bar button{min-height:44px;min-width:44px;text-align:right;text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px}
+#card .two{position:relative;aspect-ratio:1075/756}
+#card .two button{position:absolute;left:0;top:0;width:88%;z-index:1;transform:translate(13.6%,32%);box-shadow:0 2px 14px #0c1f3f33;transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+#card .two .front{z-index:2;transform:none}#card .two button:hover{box-shadow:0 10px 30px #0c1f3f4d}#card img{display:block;width:100%;height:auto}
+#card p{display:flex;gap:22px;margin:6px 0 0}#card .ja{margin-top:12px;line-height:1.4}#card .two:has(.front ~ button)~.ja{visibility:visible}#card .ja{visibility:hidden}#card a{color:inherit;line-height:44px;text-underline-offset:.2em;text-decoration-thickness:1px}
+@media(prefers-reduced-motion:no-preference){#card[open]{animation:float .2s ease-out}}
+@media(prefers-reduced-motion:reduce){#card .two button{transition:none}}
+/* About lists: the four columns fill the first 70% of the width; the line runs on. On phones they stay two by two. Black at 70% transparency. */
+.site .b-c :is(dl,dt,dd){color:#0000004d}
+@media(min-width:641px){.site .b-c dl{grid-template-columns:14.5% 20% 19% 16.5%}}
+.site section[data-part=about]{padding-bottom:2px}.site .b-c dl{margin-bottom:0}
+/* Small calling card: floats in the empty right end of the About lists; on phones it sits under them */
+.site .mini{display:flex;justify-content:flex-end;gap:16px;color:#000}
+.mini .two{position:relative;flex:none;width:168px;aspect-ratio:1075/756}
+.mini button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+.mini .two button{position:absolute;left:0;top:0;width:88%;z-index:2;box-shadow:0 3px 12px #0c1f3f40;transition:translate .25s,box-shadow .25s}
+.mini .two button+button{z-index:1;transform:translate(13.6%,32%)}.mini .two button:hover{translate:0 -3px;box-shadow:0 9px 22px #0c1f3f59}
+.mini img{display:block;width:100%;height:auto}
+.site .mini p{display:flex;flex-direction:column;align-items:flex-start;margin:0;padding:0;max-width:none}.site .mini p :is(a,button){color:#000;text-decoration:none}.site .mini p :is(a,button):hover{text-decoration:underline}
+@media(min-width:641px){.site .b-c{position:relative}.site .mini{position:absolute;right:0;top:0;width:29%}.mini .two{width:auto;flex:0 1 178px;align-self:flex-start}}
+@media(max-width:640px){.site .mini{justify-content:flex-start;align-items:center;padding:14px 0 6px 14px}.site .mini p{display:grid;grid-template-columns:auto auto;column-gap:18px}.site .mini p :is(a,button){line-height:44px;text-align:left}}
+@media(prefers-reduced-motion:reduce){.mini .two button{transition:none}}
+.site .mini p{flex:none;white-space:nowrap}.mini .two{min-width:0}
+/* About lists start flush left, in line with the name above and the opening below; the ticks stay clear of the text */
+.site .b-c dl div{padding-left:0}.site .b-c dl div::before{height:6px}
+@media(max-width:640px){.site .mini{padding-left:0}}
+/* Small calling card: the two sides spread sideways at a flat angle */
+.mini .two{flex:0 1 232px;width:auto;aspect-ratio:2.12}.mini .two button{width:69%}.mini .two button+button{transform:translate(45%,13%)}
+@media(max-width:640px){.mini .two{flex-basis:215px}}
